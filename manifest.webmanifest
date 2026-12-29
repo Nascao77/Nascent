@@ -1,6 +1,6 @@
 {
-  "name": "Nascent", "short_name": "Nascent", "lang": "it", "start_url": "./", "scope": "./",
-  "description": "Una cellula parte da sola nel mare primordiale e si evolve seguendo le vere tappe della vita.",
+  "name": "Nascent", "short_name": "Nascent", "lang": "en", "start_url": "./", "scope": "./",
+  "description": "One cell starts out alone in the ancient sea and evolves through the real stages of life.",
   "display": "fullscreen", "orientation": "any", "background_color": "#06101a", "theme_color": "#06101a",
   "icons": [
     { "src": "icona-192.png", "sizes": "192x192", "type": "image/png" },
